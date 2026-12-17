@@ -464,6 +464,32 @@ header.site.scrolled .logo-mark{width:38px;height:38px}
 
 .hero-photo>img{height:min(74svh,700px);object-fit:cover}
 @media(max-width:859px){.hero-photo>img{height:min(62svh,540px)}.hero-ghost{font-size:30vw}}
+
+/* ===== limpeza impeccable 2026-12-17: sem vicios de IA, editorial claro, marquee mantida ===== */
+:root{--bg:#ffffff;--bg2:#f4f4f2;--surface:#ffffff;--surface2:#f4f4f2;--ink:#211a15;--muted:#574c43;--line:#e2ddd6;--brand:#9c3f1c;--brand-dark:#7d3215;--camel:#7d5a33;--gold:#7d5a33;--wa:#147a3d;--wa-dark:#0f6331;--shadow:0 10px 30px rgba(33,26,21,.10)}
+@media (prefers-color-scheme: dark){:root{--bg:#ffffff;--bg2:#f4f4f2;--surface:#ffffff;--surface2:#f4f4f2;--ink:#211a15;--muted:#574c43;--line:#e2ddd6;--brand:#9c3f1c;--brand-dark:#7d3215;--camel:#7d5a33;--gold:#7d5a33;--wa:#147a3d;--wa-dark:#0f6331;--shadow:0 10px 30px rgba(33,26,21,.10)}}
+body{background:#ffffff}
+header.site,header.site.scrolled{background:#ffffff;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none;border-bottom:1px solid var(--line)}
+.brand small{font-size:.75rem;letter-spacing:.14em;color:var(--muted)}
+h1 em,h2 em,h3 em,.hero h1 em,.visit-card h3 em{font-style:normal}
+.hero{background:#ffffff}
+.hero-ghost{display:none}
+.section[data-ghost]::before{display:none}
+.hero-seal,.hero-tag,.hero-photo>img{animation:none}
+.hero-seal{filter:none}
+.hero-seal .seal-bg{fill:#ffffff}
+.wa-float::after{display:none}
+.topbar strong{color:#f0d3ab}
+.marquee{padding:14px 20px;color:#ffffff}
+.marquee-track i{color:#e8c9a0}
+.card .photo{background:#f4f4f2}
+.card .photo img,.bag-item img{object-fit:contain;object-position:center}
+.card:hover,.step:hover,.quote:hover,.btn:hover{box-shadow:0 12px 28px rgba(33,26,21,.12)}
+.opt-label{text-transform:none;letter-spacing:.02em;font-size:.9rem}
+.stat strong small{color:var(--brand)}
+.step .num{color:var(--brand)}
+.stars{color:var(--gold)}
+.visit-card h3 em{color:#e8c9a0}
 </style>
 </head>
 <body>
@@ -495,7 +521,6 @@ header.site.scrolled .logo-mark{width:38px;height:38px}
     <div class="hero-ghost" data-parallax="0.06" aria-hidden="true">AURA</div>
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">Nova coleção chegou</p>
         <h1><span class="h-line"><span>Vista-se bem,</span></span><span class="h-line"><span><em>todos os dias</em></span></span></h1>
         <p class="lead">Vestidos, jeans, camisetas e acessórios escolhidos a dedo pra você montar o look sem sair de casa. Escolha tamanho e cor, monte a sacola e finalize no WhatsApp.</p>
         <div class="hero-ctas">
@@ -555,7 +580,6 @@ header.site.scrolled .logo-mark{width:38px;height:38px}
   <section class="section" id="novidades" data-ghost="Novidades">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Acabou de chegar</p>
         <h2>Novidades <em>da semana</em></h2>
         <p>As peças mais recentes da arara. Garanta a sua antes que o tamanho acabe.</p>
       </div>
@@ -567,7 +591,6 @@ header.site.scrolled .logo-mark{width:38px;height:38px}
   <section class="section" id="catalogo" style="padding-top:8px" data-ghost="Catálogo">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Catálogo completo</p>
         <h2>Escolha seu <em>próximo look</em></h2>
         <p>Busque pelo nome, filtre por categoria, escolha tamanho e cor e adicione na sacola.</p>
       </div>
@@ -602,7 +625,6 @@ header.site.scrolled .logo-mark{width:38px;height:38px}
   <section class="section how" data-ghost="Como comprar">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Simples assim</p>
         <h2>Como <em>comprar</em></h2>
       </div>
       <div class="steps">
@@ -629,7 +651,6 @@ header.site.scrolled .logo-mark{width:38px;height:38px}
   <section class="section" id="depoimentos" data-ghost="Clientes">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Quem já comprou</p>
         <h2>Clientes que <em>voltam sempre</em></h2>
       </div>
       <div class="quotes">
@@ -657,7 +678,6 @@ header.site.scrolled .logo-mark{width:38px;height:38px}
     <div class="wrap visit-grid">
       <div>
         <div class="section-head reveal" style="margin-bottom:14px">
-          <p class="eyebrow">Dúvidas frequentes</p>
           <h2>Perguntas <em>e respostas</em></h2>
         </div>
         <details>
